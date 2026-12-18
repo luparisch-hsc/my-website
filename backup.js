@@ -1,0 +1,269 @@
+// 備份內容：試算表暫時讀不到時，網站會先顯示這份資料。平常不用修改。
+const BACKUP = {
+ "profile": [
+  [
+   "代號（請勿修改）",
+   "項目",
+   "中文",
+   "English"
+  ],
+  [
+   "name",
+   "姓名",
+   "呂秀娟",
+   "Hsiu Chuan Lu"
+  ],
+  [
+   "title",
+   "職稱",
+   "AI 專案經理／專案經理",
+   "AI Project Manager / Project Manager"
+  ],
+  [
+   "headline",
+   "標語",
+   "20 年國際 OEM/ODM 經驗，用 AI 改善商務流程",
+   "20+ years of OEM/ODM projects, now built with AI"
+  ],
+  [
+   "lead",
+   "簡介",
+   "近 15 年專注於客製化伺服器與工業電腦專案，擔任客戶與研發、採購、製造、品保之間的主要窗口。",
+   "For the past 15 years, the main contact between customers and engineering, purchasing, manufacturing and quality teams on customized server and industrial PC projects."
+  ],
+  [
+   "location",
+   "地點",
+   "桃園。可接受桃園、新北林口與遠端工作",
+   "Taoyuan, Taiwan. Open to Taoyuan, Linkou and remote roles"
+  ],
+  [
+   "strengths",
+   "專長",
+   "AI 應用與流程優化、商業需求分析、國際專案規劃與管理、跨部門資源整合、利害關係人溝通、NPI 導入",
+   "AI application and process improvement, business requirement analysis, international project management, cross-team coordination, stakeholder communication, NPI"
+  ],
+  [
+   "tools",
+   "工具",
+   "Claude, ChatGPT, Firebase, Google Cloud Run, Oracle ERP, Microsoft Project, Excel",
+   "Claude, ChatGPT, Firebase, Google Cloud Run, Oracle ERP, Microsoft Project, Excel"
+  ],
+  [
+   "education",
+   "語言與學歷",
+   "中文、英文（TOEIC 705 分，2010 年 12 月）、台語。景文工商專科學校 資訊管理科",
+   "Mandarin, English (TOEIC 705, Dec 2010), Taiwanese. Information Management, Jinwen Junior College"
+  ],
+  [
+   "email",
+   "Email",
+   "lenahc.lu@gmail.com",
+   "lenahc.lu@gmail.com"
+  ],
+  [
+   "linkedin",
+   "LinkedIn 網址",
+   "https://www.linkedin.com/in/hsiuchuan-h-5b0a57a5",
+   "https://www.linkedin.com/in/hsiuchuan-h-5b0a57a5"
+  ],
+  [
+   "photo",
+   "照片檔名",
+   "photo.jpg",
+   "photo.jpg"
+  ],
+  [
+   "banner",
+   "Banner 檔名",
+   "banner.jpg",
+   "banner.jpg"
+  ]
+ ],
+ "works": [
+  [
+   "是否顯示",
+   "狀態",
+   "代號（英文）",
+   "名稱",
+   "Name",
+   "一句話介紹",
+   "One line",
+   "說明",
+   "Description",
+   "圖片檔名（一行一張）",
+   "圖片說明（一行一張）",
+   "Captions",
+   "重點（標題｜內容）",
+   "Highlights",
+   "流程（步驟｜誰處理｜AI）",
+   "Process",
+   "特色標題",
+   "Feature title",
+   "特色內容（標題｜內容）",
+   "Feature points"
+  ],
+  [
+   "是",
+   "完成",
+   "rfq",
+   "客戶線上詢價報價系統",
+   "Online RFQ and quotation system",
+   "網站＋LINE Bot，AI 接詢價、人來報價",
+   "Website and LINE bot: AI takes inquiries, people quote",
+   "詢價散在各處、難以歸檔，還可能重複報價。這套系統把詢價、分派、報價到主管核准集中管理，共 19 個頁面、5 種角色。",
+   "Inquiries were scattered, hard to file and sometimes quoted twice. This system brings inquiry, assignment, quotation and approval together across 19 pages and 5 user roles.",
+   "rfq-home.jpg\nrfq-approve.jpg\nrfq-kpi.jpg",
+   "客戶從這裡開始詢價\n主管檢視成本與毛利後核准\n報價 KPI 報表",
+   "Where customers start an inquiry\nManagers check cost and margin before approving\nQuotation KPI report",
+   "我的角色｜與 Claude 協作完成需求規劃、流程設計、開發與測試\n使用工具｜Vue 3、Firebase、Python、OpenAI Agents SDK、LINE、Google Cloud Run",
+   "My role｜Requirements, process design, development and testing, in collaboration with Claude\nTools｜Vue 3, Firebase, Python, OpenAI Agents SDK, LINE, Google Cloud Run",
+   "送出詢價｜客戶＋AI｜AI\n提醒重複｜系統\n分派業務｜主管\n編輯報價｜業務、助理\n核准｜主管\nEmail 寄出｜業務",
+   "Send inquiry｜Customer + AI｜AI\nFlag repeats｜System\nAssign｜Manager\nPrepare quote｜Sales team\nApprove｜Manager\nEmail quote｜Sales",
+   "AI 不報價，用三層防護把關",
+   "The AI never quotes a price: three safeguards",
+   "讀不到｜AI 拿不到價格和成本資料\n不經過｜客戶問價格時，直接引導填詢價單\n攔下來｜AI 回答若出現金額，整段替換",
+   "No access｜The AI cannot read price or cost data\nDiverted｜Price questions go straight to the inquiry form\nBlocked｜Any reply containing an amount is replaced"
+  ],
+  [
+   "是",
+   "完成",
+   "copy",
+   "智慧社群文案產生器",
+   "Social media copy generator",
+   "一份內容，10 個平台的文案",
+   "One input, copy for 10 platforms",
+   "同一則內容要為每個平台重寫，字數和語氣又各不相同。輸入一次，就能產出 10 個平台的文案、行銷策略和配圖提示詞。",
+   "The same message has to be rewritten for every platform, each with its own length and tone. Enter it once to get copy, strategy notes and image prompts for 10 platforms.",
+   "copy.jpg",
+   "選擇語氣、受眾和平台",
+   "Choose tone, audience and platforms",
+   "字數警示｜依平台標示字數，超過上限會警示\n不編造內容｜要求 AI 只根據來源資料撰寫\n使用工具｜Claude、JavaScript、OpenAI API",
+   "Length check｜Counts characters per platform and warns when over the limit\nNo invented facts｜The AI is told to use only the source text\nTools｜Claude, JavaScript, OpenAI API",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "是",
+   "完成",
+   "dash",
+   "多月銷貨比較儀表板",
+   "Monthly sales comparison dashboard",
+   "拖入 Excel，離線產生報表",
+   "Drop in Excel files, get reports offline",
+   "每月手動整理 Excel 很花時間，銷售資料又不適合上傳到外部網站。把檔案拖進網頁，就能看到客戶、業務和品項的變化。",
+   "Compiling monthly Excel files takes time, and sales data should not go to outside websites. Drop the files in to see changes by customer, salesperson and product.",
+   "dashboard.jpg",
+   "最多比較 24 個月",
+   "Compares up to 24 months",
+   "完全離線｜資料不會離開使用者的電腦\n自動檢查｜找出重複資料和金額不符\n使用工具｜Claude、JavaScript、SheetJS、Chart.js",
+   "Fully offline｜Data never leaves the user's computer\nData checks｜Finds duplicate rows and mismatched amounts\nTools｜Claude, JavaScript, SheetJS, Chart.js",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "是",
+   "規劃中",
+   "resume-bot",
+   "履歷問答助理",
+   "Resume assistant",
+   "開發規劃中",
+   "Planned",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  [
+   "是",
+   "規劃中",
+   "study-bot",
+   "小學國英數問答機器人",
+   "Primary school study bot",
+   "開發規劃中",
+   "Planned",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ]
+ ],
+ "jobs": [
+  [
+   "是否顯示",
+   "期間",
+   "公司",
+   "Company",
+   "職稱",
+   "Job title",
+   "工作內容",
+   "Description"
+  ],
+  [
+   "是",
+   "2011/7 – 2026/6",
+   "營邦企業",
+   "AIC Inc.",
+   "Sales Account Manager",
+   "Sales Account Manager",
+   "職稱是業務，實際負責專案管理。曾同時擔任 3 個高複雜度伺服器機構平台專案的客戶主要窗口。",
+   "Held a sales title while managing projects in practice. Served as the primary customer contact for three complex server chassis platform projects running concurrently."
+  ],
+  [
+   "是",
+   "2007/7 – 2010/6",
+   "泰山電子",
+   "Eastern Electronics Co., Ltd.",
+   "國外業務代表",
+   "International Sales Representative",
+   "客戶關係維護、新客戶開發、報價、RMA 與國內外展覽，並獲派到美國客戶端短期駐廠。",
+   "Managed customer relationships, new business development, quotations, RMA, and domestic and international trade shows. Selected for a short-term on-site assignment at a customer facility in the United States."
+  ],
+  [
+   "是",
+   "2002/10 – 2005/2",
+   "正峰工業",
+   "Jenn Feng Industrial Tools Co., Ltd.",
+   "國外業務",
+   "International Sales",
+   "負責 OEM 案件，擔任國外客戶與研發工程師的溝通窗口。",
+   "Handled OEM projects as the contact between overseas customers and R&D engineers."
+  ],
+  [
+   "是",
+   "1997 – 2003",
+   "早期經歷",
+   "Early career",
+   "國外業務助理、執行秘書",
+   "International Sales Assistant, Executive Secretary",
+   "國際貿易、採購、物料管理與活動企劃。",
+   "International trade, purchasing, materials management and event planning."
+  ]
+ ]
+};
