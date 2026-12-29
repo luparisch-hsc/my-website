@@ -94,7 +94,19 @@ questions();
     logBox.scrollTop = mine.offsetTop - logBox.offsetTop - 8; // 長回答從開頭看起
     (from === input ? input : tabs.children[level]).focus({ preventScroll: true }); // 點按鈕提問時不叫出手機鍵盤
   }
-  const show = on => { box.hidden = !on; open.hidden = on; (on ? (matchMedia("(pointer:coarse)").matches ? close : input) : open).focus(); };
+  // 網頁裡有 data-cvbot-open 按鈕、而且那一頁正在顯示時，就收起右下角的浮動按鈕，避免重複
+  let inline = null, opener = open;
+  const place = () => { open.hidden = !box.hidden || !!inline?.offsetParent; };
+  const findInline = () => { inline = document.querySelector("[data-cvbot-open]"); place(); };
+  document.documentElement.classList.add("cvbot"); // 對話功能載入後，才顯示網頁裡的按鈕
+  document.addEventListener("pageshown", findInline);
+  document.addEventListener("click", e => { if (e.target.closest?.("[data-cvbot-open]")) show(true, "inline"); });
+  findInline();
+  const show = (on, from) => {
+    if (on) opener = from === "inline" ? null : open;
+    box.hidden = !on; place();
+    (on ? (matchMedia("(pointer:coarse)").matches ? close : input) : opener || inline || open).focus({ preventScroll: true });
+  };
   open.onclick = () => show(true); close.onclick = () => show(false);
   box.addEventListener("keydown", e => { if (e.key === "Escape") show(false); });
   form.onsubmit = e => { e.preventDefault(); ask(input.value); };

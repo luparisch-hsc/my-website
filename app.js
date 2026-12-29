@@ -54,8 +54,10 @@ function render(data) {
   const list = toObjects(data.works).filter(shown).filter(w => w["名稱"]);
   works = list.filter(w => w["狀態"] === "完成" && /^[a-z0-9-]+$/.test(w["代號（英文）"])).map(w => ({ ...w, id: w["代號（英文）"] }));
   const rackText = w => `<i></i><span>${text("b", w["名稱"], w["Name"])}${text("small", w["一句話介紹"], w["One line"])}</span><s></s>`;
-  $("rack").innerHTML = works.map(w => `<a href="#${w.id}">${rackText(w)}</a>`).join("")
-    + list.filter(w => w["狀態"] !== "完成").map(w => `<div>${rackText(w)}</div>`).join("");
+  // 履歷問答助理這一列的右側放「問問履歷小助理」按鈕（對話功能在 chat.js）
+  const botRow = w => `<div class="bot${w.id ? " done" : ""}"><i></i><span>${w.id ? `<a href="#${w.id}">${text("b", w["名稱"], w["Name"])}</a>` : text("b", w["名稱"], w["Name"])}${text("small", w["一句話介紹"], w["One line"])}</span>${text("button", "問問履歷小助理", "Ask the assistant", ' type="button" data-cvbot-open')}</div>`;
+  const rackRow = w => w["代號（英文）"] === "resume-bot" ? botRow(w) : w.id ? `<a href="#${w.id}">${rackText(w)}</a>` : `<div>${rackText(w)}</div>`;
+  $("rack").innerHTML = [...works, ...list.filter(w => w["狀態"] !== "完成")].map(rackRow).join("");
   $("tabs").innerHTML = works.map(w => text("a", w["名稱"], w["Name"], ` href="#${w.id}"`)).join("");
   if (works[0]) $("nav-works").href = "#" + works[0].id;
   $("list").innerHTML = works.map(workPage).join("");
@@ -94,6 +96,7 @@ function showPage() {
     const on = a.closest(".tabs") ? a.hash === "#" + key : a.id === "nav-works" ? page === "works" : a.hash === "#" + page;
     on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
   });
+  document.dispatchEvent(new Event("pageshown")); // 通知小助理：畫面換了
 }
 function setLanguage(en) {
   english = en;

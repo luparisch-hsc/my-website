@@ -16,8 +16,8 @@ const BACKUP = {
   [
    "title",
    "職稱",
-   "AI 專案經理／專案經理",
-   "AI Project Manager / Project Manager"
+   "AI 產品經理／專案經理",
+   "AI Product Manager / Project Manager"
   ],
   [
    "headline",
@@ -171,25 +171,25 @@ const BACKUP = {
   ],
   [
    "是",
-   "規劃中",
+   "完成",
    "resume-bot",
    "履歷問答助理",
    "Resume assistant",
-   "開發規劃中",
-   "Planned",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "中英文問答，AI 依履歷回答",
+   "AI answers from the resume",
+   "把履歷變成可以對話的小助理。訪客可以點選題目，或用中文、英文直接詢問 Lena 的經歷、作品和求職條件。",
+   "A resume you can talk to. Visitors can pick a question or ask in Chinese or English about Lena's experience, projects and job preferences.",
+   "resume-bot.jpg",
+   "點選題目，或直接提問",
+   "Pick a question or ask your own",
+   "我的角色｜規劃內容與規則、測試並提出修改，程式由 Claude 撰寫\n使用工具｜Claude、Python、OpenAI API、Google Cloud Run",
+   "My role｜Planned content and rules, tested, directed changes; code written by Claude\nTools｜Claude, Python, OpenAI API, Google Cloud Run",
+   "整理問答｜Lena\n提出問題｜訪客\n檢查次數與長度｜系統\n依履歷回答｜AI｜AI\n檢查回答｜系統\n顯示回答｜網站",
+   "Prepare content｜Lena\nAsk｜Visitor\nCheck limits｜System\nAnswer from resume｜AI｜AI\nCheck answer｜System\nShow answer｜Website",
+   "只說履歷裡有的，用三層把關",
+   "Only what the resume says: three safeguards",
+   "不放個資｜電話、地址和年齡不放進 AI 的資料\n不推測｜查不到就直說，並請訪客來信\n再檢查｜回答若出現電話、年齡或金額，整段替換",
+   "Left out｜Phone, address and age are never given to the AI\nNo guessing｜If it is not in the resume, the AI says so\nChecked｜Replies containing a phone number, age or amount are replaced"
   ],
   [
    "是",

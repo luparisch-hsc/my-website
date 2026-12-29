@@ -45,8 +45,12 @@ h1{font-size:clamp(18px,1.75vw,23px);margin-top:14px}.lead{color:var(--dim);marg
 .rack i{width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 8px var(--cy)}.rack div{min-height:46px}.rack div i{background:#65788f;box-shadow:none}
 .rack b,.rack small{display:block;line-height:1.4}.rack small{font-size:13px;color:var(--dim)}
 .rack s{height:30px;background:repeating-linear-gradient(90deg,#050b14 0 5px,#3a4d66 5px 8px);border-radius:2px}
-@media(max-width:860px){.me img{width:120px}.me{gap:14px}}
-@media(max-width:620px){.hero{grid-template-columns:minmax(0,1fr)}.name{font-size:20px;display:block}.name span{display:block}.name span+span{border:0;padding:0;font-size:17px}}
+.rack{margin-top:clamp(20px,8svh,72px)}
+.rack .bot{grid-template-columns:8px minmax(0,1fr) auto}.rack .bot.done{min-height:54px}.rack .bot.done i{background:var(--cy);box-shadow:0 0 8px var(--cy)}
+.rack .bot a{display:inline;padding:0;margin:0;border:0;background:none;min-height:0;transform:none}.rack .bot a:hover{text-decoration:underline}
+.rack .bot button{min-height:32px;padding:2px 14px;border:2px solid var(--cy);border-radius:18px;background:var(--navy);color:var(--on);font-size:14px;font-weight:600;white-space:nowrap}.rack .bot button:hover{background:var(--cy);color:#03122a}html:not(.cvbot) .bot button{display:none}
+@media(max-width:860px){.me img{width:120px}.me{gap:14px}.rack .bot button{min-height:42px}}
+@media(max-width:620px){.rack{margin-top:4px}.hero{grid-template-columns:minmax(0,1fr)}.name{font-size:20px;display:block}.name span{display:block}.name span+span{border:0;padding:0;font-size:17px}}
 </style>
 <section id="home"><div class="in">
 <img class="ban" id="p-banner" src="img/banner.jpg" width="2172" height="322" alt="串聯商務・整合 AI・驅動轉型 Connecting Business, Integrating AI, Driving Transformation">
@@ -88,7 +92,7 @@ h1{font-size:clamp(18px,1.75vw,23px);margin-top:14px}.lead{color:var(--dim);marg
 </div></div></section>
 <style>
 /* 螢幕較矮時收緊間距，讓一頁看得完 */
-@media(min-width:621px) and (max-height:820px){main>section{padding-block:8px}.hero{margin-top:10px}.rack{padding-block:6px}.rack a{min-height:44px;padding-block:1px}.rack div{min-height:34px;padding-block:1px}.rack div span{display:flex;gap:10px;align-items:baseline}.rack s{height:24px}.tabs{margin-bottom:10px}.shot img{aspect-ratio:2.35/1}.th img{aspect-ratio:3.5/1}.w{row-gap:8px}.guard{padding:9px 16px;margin-top:8px}.guard li{margin-top:3px}.facts{gap:5px;margin-top:8px}.flow li{padding:5px 12px}.jobs li{padding:11px 18px}.cols{margin-top:14px}}
+@media(min-width:621px) and (max-height:820px){main>section{padding-block:8px}.hero{margin-top:10px}.rack{padding-block:6px}.rack a{min-height:44px;padding-block:1px}.rack div{min-height:34px;padding-block:1px}.rack .bot.done{min-height:44px}.rack .bot.done span{display:block}.rack div span{display:flex;gap:10px;align-items:baseline}.rack s{height:24px}.tabs{margin-bottom:10px}.shot img{aspect-ratio:2.35/1}.th img{aspect-ratio:3.5/1}.w{row-gap:8px}.guard{padding:9px 16px;margin-top:8px}.guard li{margin-top:3px}.facts{gap:5px;margin-top:8px}.flow li{padding:5px 12px}.jobs li{padding:11px 18px}.cols{margin-top:14px}}
 @media(min-width:861px) and (max-height:700px){:root{--w:min(1240px,92vw,146svh)}body{line-height:1.5;font-size:14.5px}.w h2{font-size:20px}.me img{width:108px}}
 #works{align-items:flex-start;padding-top:20px}.big .shot img{aspect-ratio:1.6/1!important}
 </style>
@@ -101,9 +105,9 @@ dialog{border:0;padding:0;border-radius:8px;max-width:min(1400px,96vw);max-heigh
 <footer><div class="in"><span id="p-location" data-en="Preferred locations: Taoyuan | Linkou, New Taipei | Remote">工作地點偏好 :  桃園 | 新北林口 | 遠端工作</span><span class="ct"><a id="p-linkedin" href="https://www.linkedin.com/in/hsiuchuan-h-5b0a57a5" target="_blank" rel="noopener">LinkedIn</a><a id="p-email" href="mailto:lenahc.lu@gmail.com">lenahc.lu@gmail.com</a></span></div></footer>
 <dialog id="zoom" aria-label="截圖 Screenshot"><button id="shut" type="button" data-en="Close">關閉</button><img id="zimg" alt=""></dialog>
 
-<script src="backup.js"></script>
-<script src="app.js"></script>
-<style>/* 手機版底部留空間，避免小助理按鈕蓋住文字 */@media(max-width:860px){main>section{padding-bottom:72px!important}}</style>
-<script src="chat.js?v=7" data-api="https://cv-bot-pwarqs2zoa-de.a.run.app"></script>
+<script src="backup.js?v=2"></script>
+<script src="app.js?v=2"></script>
+<style>/* 手機版底部留空間，避免小助理按鈕蓋住文字 */@media(max-width:860px){main>section:not(#home){padding-bottom:72px!important}}</style>
+<script src="chat.js?v=8" data-api="https://cv-bot-pwarqs2zoa-de.a.run.app"></script>
 </body>
 </html>
