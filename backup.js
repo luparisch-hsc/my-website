@@ -34,8 +34,8 @@ const BACKUP = {
   [
    "location",
    "地點",
-   "桃園。可接受桃園、新北林口與遠端工作",
-   "Taoyuan, Taiwan. Open to Taoyuan, Linkou and remote roles"
+   "工作地點偏好 :  桃園 | 新北林口 | 遠端工作",
+   "Preferred locations: Taoyuan | Linkou, New Taipei | Remote"
   ],
   [
    "strengths",
