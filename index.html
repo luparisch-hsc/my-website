@@ -92,8 +92,35 @@ h1{font-size:clamp(18px,1.75vw,23px);margin-top:14px}.lead{color:var(--dim);marg
 </div></div></section>
 <style>
 /* 螢幕較矮時收緊間距，讓一頁看得完 */
-@media(min-width:621px) and (max-height:820px){main>section{padding-block:8px}.hero{margin-top:10px}.rack{padding-block:6px}.rack a{min-height:44px;padding-block:1px}.rack div{min-height:34px;padding-block:1px}.rack .bot.done{min-height:44px}.rack .bot.done span{display:block}.rack div span{display:flex;gap:10px;align-items:baseline}.rack s{height:24px}.tabs{margin-bottom:10px}.shot img{aspect-ratio:2.35/1}.th img{aspect-ratio:3.5/1}.w{row-gap:8px}.guard{padding:9px 16px;margin-top:8px}.guard li{margin-top:3px}.facts{gap:5px;margin-top:8px}.flow li{padding:5px 12px}.jobs li{padding:11px 18px}.cols{margin-top:14px}}
-@media(min-width:861px) and (max-height:700px){:root{--w:min(1240px,92vw,146svh)}body{line-height:1.5;font-size:14.5px}.w h2{font-size:20px}.me img{width:108px}}
+@media(min-width:621px) and (max-width:860px) and (max-height:820px),(min-width:861px) and (max-aspect-ratio:4/3) and (max-height:820px){main>section{padding-block:8px}.hero{margin-top:10px}.rack{padding-block:6px}.rack a{min-height:44px;padding-block:1px}.rack div{min-height:34px;padding-block:1px}.rack .bot.done{min-height:44px}.rack .bot.done span{display:block}.rack div span{display:flex;gap:10px;align-items:baseline}.rack s{height:24px}.tabs{margin-bottom:10px}.shot img{aspect-ratio:2.35/1}.th img{aspect-ratio:3.5/1}.w{row-gap:8px}.guard{padding:9px 16px;margin-top:8px}.guard li{margin-top:3px}.facts{gap:5px;margin-top:8px}.flow li{padding:5px 12px}.jobs li{padding:11px 18px}.cols{margin-top:14px}}
+/* 電腦版：以 16:9 螢幕設計。--u 是「1366×633 畫面中的 1px」，螢幕變大時整頁等比例放大 */
+@media(min-width:861px) and (min-aspect-ratio:4/3){
+:root{--u:clamp(.81px,min(100vw / 1366,100svh / 633),2.4px);--w:min(93vw,calc(1256*var(--u)))}
+body{font-size:max(13px,calc(14.5*var(--u)));line-height:1.5}
+header .in{min-height:calc(52*var(--u))}header a{padding:calc(12*var(--u)) calc(15*var(--u))}#lang{min-height:calc(40*var(--u));padding:0 calc(14*var(--u))}
+footer .in{font-size:max(13px,calc(13.5*var(--u)));padding-block:0;min-height:calc(42*var(--u))}footer a{padding:calc(5*var(--u)) 0}
+main>section,main>#works{align-items:stretch;padding-block:calc(10*var(--u))}main>section>.in{display:flex;flex-direction:column;justify-content:space-evenly}
+.hero{margin:0;gap:calc(44*var(--u));grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.me{gap:calc(22*var(--u))}.me img{width:calc(124*var(--u))}.name{font-size:calc(26*var(--u))}.me p{font-size:calc(16*var(--u))}
+h1{font-size:calc(22*var(--u));margin-top:calc(12*var(--u))}.lead{margin-top:calc(6*var(--u))}
+.rack{margin-top:calc(22*var(--u));padding:calc(9*var(--u)) calc(14*var(--u))}
+.rack a,.rack div,.rack .bot{min-height:calc(48*var(--u));padding:calc(2*var(--u)) calc(14*var(--u));gap:calc(12*var(--u))}.rack a,.rack div{grid-template-columns:8px minmax(0,1fr) calc(66*var(--u))}
+.rack div{min-height:calc(38*var(--u))}.rack .bot.done{min-height:calc(48*var(--u))}
+.rack small{font-size:max(12px,calc(12.5*var(--u)))}.rack s{height:calc(26*var(--u))}.rack .bot button{min-height:calc(32*var(--u));font-size:max(13px,calc(14*var(--u)));padding:0 calc(15*var(--u))}
+#works>.in{justify-content:flex-start}.tabs{margin-bottom:0;flex:none}.tabs a{padding:calc(8*var(--u)) calc(15*var(--u))}#list{flex:1;display:flex}.w{width:100%;margin-block:auto;padding-top:calc(10*var(--u));gap:calc(10*var(--u)) calc(34*var(--u));align-items:stretch}
+.w>div{display:flex;flex-direction:column}.w>div:nth-child(2){justify-content:center}
+.shot img,.big .shot img{aspect-ratio:auto!important;height:auto;max-height:calc(100svh - 276*var(--u))}.shot span{padding:calc(4*var(--u)) calc(10*var(--u));font-size:max(12px,calc(13*var(--u)))}
+.w:has(.th) .shot img{max-height:calc(65svh - 198*var(--u))}.big .shot img{max-height:calc(100svh - 212*var(--u))}.th{gap:calc(10*var(--u));margin-top:calc(8*var(--u))}.w .th .shot img{aspect-ratio:2.7!important;max-height:calc(35svh - 134*var(--u))}
+.w h2,#career h2{font-size:calc(23*var(--u))}.w .sum{margin-top:calc(4*var(--u))}
+.guard{margin:calc(10*var(--u) + (100svh - 633*var(--u))*.12) 0 0;padding:calc(10*var(--u)) calc(18*var(--u))}.guard h3{font-size:calc(16*var(--u))}.guard li{grid-template-columns:calc(96*var(--u)) minmax(0,1fr);margin-top:calc(3*var(--u))}
+.facts,.big .facts{margin:calc(9*var(--u) + (100svh - 633*var(--u))*.12) 0 0;gap:calc(6*var(--u))}.w.big{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.big .facts{gap:calc(16*var(--u));margin-top:calc(18*var(--u))}.facts h3{font-size:calc(15*var(--u))}
+.flow li{padding:calc(6*var(--u)) calc(12*var(--u))}.flow span{font-size:max(12px,calc(13*var(--u)))}
+#career h2{margin:0}.jobs{gap:calc(12*var(--u))}.jobs li{padding:calc(12*var(--u)) calc(22*var(--u))}.jobs time{font-size:max(12px,calc(13.5*var(--u)))}.jobs b{font-size:calc(17*var(--u))}
+.cols{margin:0;gap:calc(32*var(--u))}.cols h3{font-size:calc(16*var(--u))}
+/* AI 作品頁、經歷頁：小助理按鈕收進頁尾右側，不蓋住內容 */
+:root{--cvbot-bottom:calc(4*var(--u));--cvbot-right:calc((100vw - var(--w)) / 2);--cvbot-height:calc(34*var(--u));--cvbot-font:max(13px,calc(14*var(--u)))}
+html.cvbot:has(#home[hidden]) footer .in{padding-right:max(calc(250*var(--u)),238px)}
+}
 #works{align-items:flex-start;padding-top:20px}.big .shot img{aspect-ratio:1.6/1!important}
 </style>
 </main>
@@ -105,9 +132,9 @@ dialog{border:0;padding:0;border-radius:8px;max-width:min(1400px,96vw);max-heigh
 <footer><div class="in"><span id="p-location" data-en="Preferred locations: Taoyuan | Linkou, New Taipei | Remote">工作地點偏好 :  桃園 | 新北林口 | 遠端工作</span><span class="ct"><a id="p-linkedin" href="https://www.linkedin.com/in/hsiuchuan-h-5b0a57a5" target="_blank" rel="noopener">LinkedIn</a><a id="p-email" href="mailto:lenahc.lu@gmail.com">lenahc.lu@gmail.com</a></span></div></footer>
 <dialog id="zoom" aria-label="截圖 Screenshot"><button id="shut" type="button" data-en="Close">關閉</button><img id="zimg" alt=""></dialog>
 
-<script src="backup.js?v=2"></script>
+<script src="backup.js?v=3"></script>
 <script src="app.js?v=2"></script>
 <style>/* 手機版底部留空間，避免小助理按鈕蓋住文字 */@media(max-width:860px){main>section:not(#home){padding-bottom:72px!important}}</style>
-<script src="chat.js?v=8" data-api="https://cv-bot-pwarqs2zoa-de.a.run.app"></script>
+<script src="chat.js?v=9" data-api="https://cv-bot-pwarqs2zoa-de.a.run.app"></script>
 </body>
 </html>

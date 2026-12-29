@@ -28,8 +28,8 @@ const BACKUP = {
   [
    "lead",
    "簡介",
-   "近 15 年專注於客製化伺服器與工業電腦專案，擔任客戶與研發、採購、製造、品保之間的主要窗口。",
-   "For the past 15 years, the main contact between customers and engineering, purchasing, manufacturing and quality teams on customized server and industrial PC projects."
+   "近 15 年專注於客製化伺服器與工業電腦產業，擔任客戶與研發、採購、製造、品保之間的主要窗口。熟悉辦公室事務與工廠作業流程。",
+   "With nearly 15 years of experience in the customized server and industrial PC industries, serving as the key liaison between customers and cross-functional teams, including R&D, Procurement, Manufacturing, and Quality Assurance. Well-versed in both office administration and factory operations, with a strong understanding of end-to-end business and production workflows."
   ],
   [
    "location",

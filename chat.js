@@ -31,7 +31,7 @@
   *{box-sizing:border-box}:host{font:400 15px/1.6 Sora,"Noto Sans TC","Microsoft JhengHei",sans-serif}
   button,input{font:inherit}button{cursor:pointer}[hidden]{display:none!important}
   :focus-visible{outline:3px solid #5fdcf7;outline-offset:2px}
-  .open{position:fixed;right:20px;bottom:64px;z-index:50;min-height:48px;padding:0 20px;border:2px solid #5fdcf7;border-radius:24px;background:#041a36;color:#eef7ff;font-weight:600;box-shadow:0 4px 16px #0006}
+  .open{position:fixed;right:var(--cvbot-right,20px);bottom:var(--cvbot-bottom,64px);z-index:50;min-height:var(--cvbot-height,48px);font-size:var(--cvbot-font,inherit);padding:0 20px;border:2px solid #5fdcf7;border-radius:24px;background:#041a36;color:#eef7ff;font-weight:600;box-shadow:0 4px 16px #0006}
   .box{position:fixed;right:20px;bottom:16px;z-index:51;width:min(560px,calc(100vw - 32px));height:min(760px,calc(100dvh - 32px));display:flex;flex-direction:column;background:#fff;color:#0b1d33;border:1px solid #cfdbe7;border-radius:12px;overflow:hidden;box-shadow:0 10px 40px #0007}
   .top{display:flex;align-items:center;justify-content:space-between;background:#041a36;color:#eef7ff;padding:0 4px 0 14px}
   .top b{font-size:15px}.top button{min-height:38px;padding:0 12px;border:0;background:none;color:inherit;font-size:14px}
