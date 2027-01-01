@@ -11,7 +11,7 @@ const BACKUP = {
    "name",
    "姓名",
    "呂秀娟",
-   "Hsiu Chuan Lu"
+   "( Hsiu Chuan ) Lena Lu"
   ],
   [
    "title",
@@ -193,25 +193,25 @@ const BACKUP = {
   ],
   [
    "是",
-   "規劃中",
-   "study-bot",
-   "小學國英數問答機器人",
-   "Primary school study bot",
-   "開發規劃中",
-   "Planned",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
+   "完成",
+   "party-game",
+   "猜題命運轉盤",
+   "Quiz and prize wheel game",
+   "多人同時答題，答對再抽獎",
+   "Play together, answer, then spin",
+   "過年聚餐的多人猜題遊戲，題庫共 388 題。發起人設定獎項並分享連結到 LINE 群組，大家用手機同時答題，最後一起轉轉盤抽獎。",
+   "A group quiz for New Year gatherings, with 388 questions in Chinese. The host sets prizes and shares a link to a LINE group; everyone answers by phone, then spins for prizes.",
+   "party-game-play.jpg\nparty-game-setup.jpg\nparty-game-prizes.jpg",
+   "抽類別、答題、轉盤抽獎\n設定獎項和難度\n獎項清單與兌現",
+   "Category, question and prize wheel\nSet prizes and difficulty\nPrize list",
+   "我的角色｜規劃玩法與規則、測試並提出修改，程式和題目由 Claude 撰寫\n使用工具｜Claude、Python、FastAPI、Firestore、Google Cloud Run",
+   "My role｜Planned the game and rules, tested, directed changes; Claude wrote the code and questions\nTools｜Claude, Python, FastAPI, Firestore, Google Cloud Run",
+   "設定獎項｜發起人\n分享連結｜發起人\n抽類別出題｜系統\n同時答題｜參加者\n轉盤抽獎｜答對的人\n勾選兌現｜發起人",
+   "Set prizes｜Host\nShare link｜Host\nDraw a category｜System\nAnswer｜Players\nSpin for prizes｜Winners\nMark as given｜Host",
+   "依聚會需求設計的規則",
+   "Rules designed for gatherings",
+   "一起作答｜最多 50 人同時看到同一題\n減少重複｜24 小時內看過的題目優先避開\n健康題｜對照官方或醫院資料查證",
+   "Together｜Up to 50 players see the same question\nVariety｜Avoids questions seen in the past 24 hours\nHealth｜Checked against official or hospital sources"
   ]
  ],
  "jobs": [

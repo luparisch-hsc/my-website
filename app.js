@@ -96,6 +96,8 @@ function showPage() {
     const on = a.closest(".tabs") ? a.hash === "#" + key : a.id === "nav-works" ? page === "works" : a.hash === "#" + page;
     on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
   });
+  const tab = document.querySelector(".tabs [aria-current]"); // 手機版：把目前的作品分頁捲到看得到的位置
+  if (tab) $("tabs").scrollLeft += tab.getBoundingClientRect().left - $("tabs").getBoundingClientRect().left - 16;
   document.dispatchEvent(new Event("pageshown")); // 通知小助理：畫面換了
 }
 function setLanguage(en) {
